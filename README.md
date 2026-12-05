@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0866-rectangle-overlap](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0866-rectangle-overlap) |
 | [1725-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1725-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2235-add-two-integers](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2235-add-two-integers) |
+| [2413-smallest-even-multiple](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2413-smallest-even-multiple) |
 | [3869-smallest-index-with-digit-sum-equal-to-index](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/3869-smallest-index-with-digit-sum-equal-to-index) |
 | [4245-count-commas-in-range](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/4245-count-commas-in-range) |
 | [4248-count-commas-in-range-ii](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/4248-count-commas-in-range-ii) |
@@ -102,4 +103,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
