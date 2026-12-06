@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2235-add-two-integers](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2413-smallest-even-multiple) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2481-minimum-cuts-to-divide-a-circle) |
+| [2582-pass-the-pillow](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2582-pass-the-pillow) |
 | [3869-smallest-index-with-digit-sum-equal-to-index](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/3869-smallest-index-with-digit-sum-equal-to-index) |
 | [4245-count-commas-in-range](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/4245-count-commas-in-range) |
 | [4248-count-commas-in-range-ii](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/4248-count-commas-in-range-ii) |
@@ -137,4 +138,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0292-nim-game](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1025-divisor-game) |
+## Simulation
+|  |
+| ------- |
+| [2582-pass-the-pillow](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2582-pass-the-pillow) |
 <!---LeetCode Topics End-->
