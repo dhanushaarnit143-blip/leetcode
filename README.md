@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0292-nim-game](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0292-nim-game) |
 | [0866-rectangle-overlap](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0866-rectangle-overlap) |
 | [1025-divisor-game](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1025-divisor-game) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1725-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1725-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2119-a-number-after-a-double-reversal](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2119-a-number-after-a-double-reversal) |
