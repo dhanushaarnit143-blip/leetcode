@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1725-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1725-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2119-a-number-after-a-double-reversal](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2119-a-number-after-a-double-reversal) |
+| [2169-count-operations-to-obtain-zero](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2169-count-operations-to-obtain-zero) |
 | [2235-add-two-integers](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2413-smallest-even-multiple) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2481-minimum-cuts-to-divide-a-circle) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0258-add-digits) |
+| [2169-count-operations-to-obtain-zero](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2169-count-operations-to-obtain-zero) |
 | [2582-pass-the-pillow](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2582-pass-the-pillow) |
 ## Bit Manipulation
 |  |
