@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2413-smallest-even-multiple](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2413-smallest-even-multiple) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2544-alternating-digit-sum](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2544-alternating-digit-sum) |
 | [2582-pass-the-pillow](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2582-pass-the-pillow) |
 | [3869-smallest-index-with-digit-sum-equal-to-index](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/3869-smallest-index-with-digit-sum-equal-to-index) |
 | [4245-count-commas-in-range](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/4245-count-commas-in-range) |
