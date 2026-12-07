@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0009-palindrome-number) |
+| [0258-add-digits](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0292-nim-game) |
 | [0866-rectangle-overlap](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0866-rectangle-overlap) |
 | [1025-divisor-game](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1025-divisor-game) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0258-add-digits) |
 | [2413-smallest-even-multiple](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2413-smallest-even-multiple) |
 ## Brainteaser
 |  |
@@ -147,5 +149,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0258-add-digits) |
 | [2582-pass-the-pillow](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2582-pass-the-pillow) |
 <!---LeetCode Topics End-->
