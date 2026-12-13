@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [1672-richest-customer-wealth](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1672-richest-customer-wealth) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [1920-build-array-from-permutation](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1929-concatenation-of-array) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0864-image-overlap](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0864-image-overlap) |
+| [1672-richest-customer-wealth](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1672-richest-customer-wealth) |
 ## Geometry
 |  |
 | ------- |
