@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0709-to-lower-case](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0771-jewels-and-stones) |
 | [0977-distinct-subsequences-ii](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0977-distinct-subsequences-ii) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0001-two-sum) |
 | [0242-valid-anagram](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0771-jewels-and-stones](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0771-jewels-and-stones) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1644-maximum-number-of-non-overlapping-substrings](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1644-maximum-number-of-non-overlapping-substrings) |
@@ -197,4 +199,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2427-number-of-common-factors](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2427-number-of-common-factors) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
