@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0392-is-subsequence) |
 | [0709-to-lower-case](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0771-jewels-and-stones) |
 | [0977-distinct-subsequences-ii](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0977-distinct-subsequences-ii) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0392-is-subsequence](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0392-is-subsequence) |
 | [0977-distinct-subsequences-ii](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0977-distinct-subsequences-ii) |
 | [1025-divisor-game](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1025-divisor-game) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -138,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0125-valid-palindrome) |
+| [0392-is-subsequence](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0392-is-subsequence) |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 ## Greedy
 |  |
