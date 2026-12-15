@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0242-valid-anagram) |
+| [0345-reverse-vowels-of-a-string](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0389-find-the-difference) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0125-valid-palindrome) |
+| [0345-reverse-vowels-of-a-string](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/0392-is-subsequence) |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/dhanushaarnit143-blip/leetcode/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 ## Greedy
